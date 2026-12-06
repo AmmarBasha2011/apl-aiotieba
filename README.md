@@ -24,7 +24,7 @@ pip install aiotieba
 
 ## الكلمات اللي بتضيفها
 
-**453 عنصراً عربياً** (الدوال: 287، الثوابت: 166).
+**452 عنصراً عربياً** (الدوال: 287، الثوابت: 165).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -336,7 +336,6 @@ pip install aiotieba
 | `يوتيبا_ابي_سيند_مسج_CMD` | `aiotieba.api.send_msg.CMD` | ثابت |
 | `يوتيبا_ابي_ضبط_بلاكليست_CMD` | `aiotieba.api.set_blacklist.CMD` | ثابت |
 | `يوتيبا_ابي_ضبط_مسج_ريديد_CMD` | `aiotieba.api.set_msg_readed.CMD` | ثابت |
-| `يوتيبا_ابي_وبلود_وس_سيك_CMD` | `aiotieba.api.upload_ws_sec.CMD` | ثابت |
 | `يوتيبا_كلينت_CHAT_فيرسيون` | `aiotieba.client.CHAT_VERSION` | ثابت |
 | `يوتيبا_كلينت_LAST_ريبليرس_فيرسيون` | `aiotieba.client.LAST_REPLYERS_VERSION` | ثابت |
 | `يوتيبا_كلينت_TYPE_تشيكينج` | `aiotieba.client.TYPE_CHECKING` | ثابت |
