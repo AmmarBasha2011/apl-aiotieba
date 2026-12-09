@@ -1,20 +1,20 @@
 {
-  "name": "aiotieba",
-  "package": "aiotieba",
-  "version": "1.0.0",
-  "title": "مكتبة aiotieba — مكتبة aiotieba للغة APL للغة APL",
-  "description": "مكتبة aiotieba للغة APL. كلمات عربية للغة APL تلف حزمة aiotieba.",
-  "entry": "aiotieba_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aiotieba"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aiotieba"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aiotieba"
+ "name": "aiotieba",
+ "package": "aiotieba",
+ "version": "1.0.0",
+ "title": "مكتبة aiotieba للغة APL",
+ "description": "مكتبة aiotieba للغة APL. كلمات عربية للغة APL تلف حزمة aiotieba.",
+ "entry": "aiotieba_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aiotieba"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aiotieba"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aiotieba"
 }
